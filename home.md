@@ -11,7 +11,8 @@
 * ![私聊](https://github.com/15130140362/savePictureAndOther/blob/master/qq/%E8%81%8A%E5%A4%A9%E7%95%8C%E9%9D%A2.png)
 ### 3.1 不能同时登陆模块
 * ![不能同时登陆]
-* 每一次用户登录的时候,我们会检测userOnlineList中是否有用相同的用户账号，如果有的话我们呢会让之前的线程停止运行，然后运行当前的线程，实例如下图8：(https://github.com/15130140362/savePictureAndOther/blob/master/qq/%E4%B8%8D%E8%83%BD%E5%90%8C%E6%97%B6%E7%99%BB%E9%99%86%E6%A8%A1%E5%9D%97%E7%9A%84%E5%AE%9E%E7%8E%B0.png)
+* 每一次用户登录的时候,我们会检测userOnlineList中是否有用相同的用户账号，如果有的话我们呢会让之前的线程停止运行，然后运行当前的线程，实例如下
+* ![不能同时登陆](https://github.com/15130140362/savePictureAndOther/blob/master/qq/%E4%B8%8D%E8%83%BD%E5%90%8C%E6%97%B6%E7%99%BB%E9%99%86%E6%A8%A1%E5%9D%97%E7%9A%84%E5%AE%9E%E7%8E%B0.png)
 ### 4 文件传送模块
 * 为了实现发送文件的功能，我们在来聊天界面添加了一个发送文件的按钮，如下图
 ![文件传送](https://github.com/15130140362/savePictureAndOther/blob/master/qq/%E5%8F%91%E9%80%81%E6%96%87%E6%A1%A3.png)
